@@ -1,0 +1,11 @@
+
+*.out
+
+*.o
+
+build/src/*
+build/bin/xhpcg
+build/bin/*
+build/bin/*.txt
+
+*.log
